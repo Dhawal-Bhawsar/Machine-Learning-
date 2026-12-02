@@ -92,16 +92,13 @@ Visualized the distribution of music genres using Seaborn.
 
 <img width="502" height="416" alt="image" src="https://github.com/user-attachments/assets/2d53934c-ce49-4244-bd80-58f78101e915" />
 
-![Genre Distribution](images/genre_distribution.png)
-
 ### 4. Correlation Analysis
 
 Generated a correlation matrix to examine relationships between numerical features and encoded genre labels.
 
 **Correlation Heatmap**
 
-
-![Correlation Heatmap](images/correlation_heatmap.png)
+<img width="1089" height="837" alt="image" src="https://github.com/user-attachments/assets/4838a942-61b8-44d1-ada0-4a7408f02590" />
 
 ### 5. Feature Standardization
 
@@ -116,7 +113,7 @@ Applied StandardScaler to standardize numerical features before performing PCA.
 
 **Explained Variance by Principal Components**
 
-![PCA Explained Variance](images/explained_variance.png)
+<img width="611" height="388" alt="image" src="https://github.com/user-attachments/assets/8dbf9cd7-4474-4e25-8172-1ddd32011b36" />
 
 ### 7. Model Training
 
